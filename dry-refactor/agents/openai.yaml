@@ -1,0 +1,4 @@
+interface:
+  display_name: "DRY Refactor"
+  short_description: "Refactor duplicated logic into shared helpers and abstractions"
+  default_prompt: "Use $dry-refactor to perform a focused DRY pass on the current task by extracting duplicated logic, repeated setup, repeated wrappers, repeated config transformations, and repeated scenario or test setup into shared code."

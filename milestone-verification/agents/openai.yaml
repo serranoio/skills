@@ -1,0 +1,4 @@
+interface:
+  display_name: "Milestone Verification"
+  short_description: "Derive and run proof checks for M1-M7 from reqs.md"
+  default_prompt: "Audit milestone claims with diagnose-first analysis, derive required proof tests from code, run the minimal pytest subset, parse English behavior descriptions from executed tests, and generate docs/Mi-VERIFICATION.md plus docs/Mi-CHECKPOINT.md updates. If verdict is FAILURE/FAIL, run diagnose on root causes, implement fixes, and re-verify. If verdict is PASS, run git add . and commit verification updates."
