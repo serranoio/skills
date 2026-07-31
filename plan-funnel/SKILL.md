@@ -45,6 +45,29 @@ Review checkpoint before every confirmation gate:
 - check whether artifact wording confuses "exists" with "works"
 - correct the artifact before presenting it to the user
 
+## Concrete Enabled Examples
+
+Planning artifacts produced through this workflow must explain what the finished
+work lets the user or operator actually do.
+
+Rules:
+- require concrete examples when a plan introduces product behavior,
+  operations, metrics, ledgers, gates, automation, state transitions, or
+  promotion/rollback decisions
+- examples should show starting state, system action, persisted evidence,
+  user/operator-visible result, and the decision enabled
+- use realistic sample values for metrics, thresholds, records, or decisions
+  when those concepts are central to the plan
+- carry good examples from diagnosis, PRD, or grilling into the final plan
+  instead of letting them disappear into abstract phases
+- do not add example sections for purely mechanical/internal-only work unless
+  they clarify a risk or decision
+
+Review checkpoint before every confirmation gate:
+- check whether the artifact is too abstract for the user to understand what it
+  enables
+- if so, add or request concrete examples before advancing to the next stage
+
 ## Artifact Placement
 
 This workflow must honor the artifact destination the user asks for.
@@ -135,6 +158,9 @@ Rules:
 - treat scenario acceptance criteria as the source of truth for product requirements
 - reject orphan requirements that are not attached to a user scenario acceptance criterion
 - require the PRD to call out current implementation status in direct language when the current system is only partial or unreliable
+- include concrete examples for non-trivial behaviors, metrics, gates, ledgers,
+  automation, or state transitions so the user can see what the product will
+  let them do
 
 ### Stage 4: Technology Decision Resolution
 
@@ -174,6 +200,10 @@ Rules:
 - derive plan requirements from PRD user scenarios and their nested acceptance criteria
 - carry the resolved technology and architecture decisions into the plan as explicit implementation constraints
 - include the verification contract in the plan
+- include an `Enabled Workflows And Examples` section when the plan is not
+  purely mechanical; preserve concrete examples from upstream artifacts and add
+  examples where metrics, ledgers, gates, automation, or state transitions would
+  otherwise be abstract
 - require each vertical slice to list the PRD user scenarios and acceptance criteria it satisfies
 - require each vertical slice to be verified only through the scenario harness
 - require the plan to state explicitly that the harness must use product-first routes and contracts rather than scenario-specific product wiring

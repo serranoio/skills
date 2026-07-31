@@ -15,6 +15,9 @@ Borrow the good parts of PRD-to-plan workflows:
 - prefer end-to-end phases over horizontal layer backlogs
 - draw requirements from user scenarios when available
 - write acceptance criteria that are concrete enough to execute
+- include concrete examples of what the completed plan lets a user or operator
+  do, especially when the plan introduces metrics, gates, ledgers, automation,
+  state transitions, or operational decisions
 
 Do not create hidden planning directories or `./plans/` by default. Produce an `implementation-plan.md` artifact in the location the surrounding workflow expects.
 
@@ -78,6 +81,8 @@ The final `implementation-plan.md` should use this structure:
 
 ## Durable Architectural Decisions
 
+## Enabled Workflows And Examples
+
 ## Phase Breakdown
 
 ## Execution Steps
@@ -94,12 +99,53 @@ The final `implementation-plan.md` should use this structure:
 - `Problem Statement`: what is being built and why
 - `Goal And Non-Goals`: explicit scope boundaries
 - `Durable Architectural Decisions`: stable decisions other phases depend on
+- `Enabled Workflows And Examples`: concrete examples of the user/operator
+  outcomes the plan enables; required for non-trivial product, operational,
+  metric, ledger, gate, automation, or state-transition plans
 - `Phase Breakdown`: thin vertical slices with user stories or workflow coverage, what to build, and acceptance criteria
 - `Phase Breakdown`: each slice must trace to source user scenarios and acceptance criteria when available
 - `Execution Steps`: ordered sequence to implement the slices with dependencies and proof of completion
 - `Risks And Failure Modes`: realistic breakpoints and safeguards
 - `Verification Hooks`: the scenarios, commands, or observable outcomes later verification work will build on
 - `Open Questions`: only real unresolved issues
+
+## Enabled Workflow Examples
+
+For non-trivial plans, include 3-7 concise examples before the phase breakdown.
+Examples should make the plan legible from the user's point of view, not merely
+from the implementer's point of view.
+
+Prefer this shape:
+
+~~~md
+### Example: <operator-visible outcome>
+
+Starting state:
+- ...
+
+System action:
+- ...
+
+Persisted evidence:
+```text
+...
+```
+
+Operator-visible result:
+- ...
+
+Decision enabled:
+- ...
+~~~
+
+Example quality bar:
+- use realistic entities, states, metrics, records, or decisions
+- show input -> system action -> persisted evidence -> visible output -> enabled
+  decision
+- include sample values when metrics, ledgers, gates, or thresholds matter
+- tie examples to user scenarios and acceptance criteria where possible
+- do not add examples for purely mechanical/internal-only changes unless they
+  clarify risk or implementation shape
 
 ## Guardrails
 
