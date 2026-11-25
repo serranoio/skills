@@ -56,6 +56,10 @@ Rules:
   promotion/rollback decisions
 - examples should show starting state, system action, persisted evidence,
   user/operator-visible result, and the decision enabled
+- plans that change production behavior should separate the E2E harness scenario
+  contract from unit/integration branch coverage
+- plans should include a proposed file tree at the end when implementation
+  scope is non-trivial
 - use realistic sample values for metrics, thresholds, records, or decisions
   when those concepts are central to the plan
 - carry good examples from diagnosis, PRD, or grilling into the final plan
@@ -200,7 +204,15 @@ Rules:
 - derive plan requirements from PRD user scenarios and their nested acceptance criteria
 - carry the resolved technology and architecture decisions into the plan as explicit implementation constraints
 - include the verification contract in the plan
-- include an `Enabled Workflows And Examples` section when the plan is not
+- include an `E2E Scenario Contract` section when the plan changes production
+  behavior; specify scenario ids, mock/fixture setup, exact commands, and
+  precommit trigger mapping when changed-file scenario selection exists
+- assign branch matrices and edge cases to unit/integration tests instead of
+  expanding the harness scenario count unless the branch needs full operator
+  workflow proof
+- include a `Proposed File Tree` section at the end for non-trivial
+  implementation work
+- include a `Scenarios With Enabled Workflows` section when the plan is not
   purely mechanical; preserve concrete examples from upstream artifacts and add
   examples where metrics, ledgers, gates, automation, or state transitions would
   otherwise be abstract

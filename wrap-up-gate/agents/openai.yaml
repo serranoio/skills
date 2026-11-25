@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wrap-Up Gate"
+  short_description: "Run final review and fixer gates"
+  default_prompt: "Use $wrap-up-gate to run the final review, fixer, and validation gate for this change."

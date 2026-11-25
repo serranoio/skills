@@ -61,8 +61,10 @@ Before drafting, inspect:
 - related guardrails that may already cover the issue
 - repo-specific wording about review gates, proof, and exceptions
 
-Do not renumber existing IDs or reuse retired IDs. Draft new top-level
-guardrails with the next available `ARCH-GR-###` ID. For subguardrail docs,
+Deleting, moving, renumbering or reusing IDs is allowed only when the user
+directs it; the same change updates every citation to an affected ID across
+docs, skills, code comments and tests. Draft new top-level guardrails with the
+next available `ARCH-GR-###` ID unless the user directs a renumbering. For subguardrail docs,
 match any local sub-ID convention if one exists; otherwise propose a compact
 scheme in the draft and get user approval before applying it.
 

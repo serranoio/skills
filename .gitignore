@@ -1,0 +1,4 @@
+# Managed by the tools, not this repo
+.system/
+synced/
+.DS_Store

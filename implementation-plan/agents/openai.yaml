@@ -1,4 +1,0 @@
-interface:
-  display_name: "Implementation Plan"
-  short_description: "Create a standalone implementation-plan.md artifact"
-  default_prompt: "Use $implementation-plan to turn the provided PRD, scoped brief, or reviewed planning artifacts into a concrete implementation-plan.md with durable architectural decisions, thin vertical slices, scenario-derived requirements, acceptance criteria, and execution sequencing."

@@ -11,6 +11,8 @@ Include:
 - The tradeoffs that should guide design choices.
 - The decision rule for choosing between plausible options.
 
+The Guiding Policy sets strategic direction and decision criteria. It may narrow the solution space, but do not treat it as a final implementation choice when materially different solutions still need comparison.
+
 Avoid:
 
 - Listing implementation tasks.

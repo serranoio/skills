@@ -33,6 +33,8 @@ Prioritize:
 
 Compare the new code with adjacent code paths and identify repeated logic that now has more than one owner.
 
+If the repository defines `bun run check:duplication` (jscpd), run it first and treat every reported clone as a required target; the gate allows zero.
+
 Focus on:
 - code added in this task
 - nearby code that should now be consolidated
