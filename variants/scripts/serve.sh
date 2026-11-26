@@ -34,7 +34,9 @@ start_slot() {
   port_in_use "$port" && die "$slot: port $port is taken by something else"
   [ -n "$dev" ] || die "no dev command; set one with spawn.sh --dev"
   cmd="${dev//\{port\}/$port}"
-  (cd "$path" && nohup sh -c "exec $cmd" > "$dir/$slot.log" 2>&1 < /dev/null & echo $! > "$dir/$slot.pid")
+  # `;` not `&&`: `a && b &` would background the whole list, leaving a
+  # subshell waiting on the server and holding the caller's output open.
+  (cd "$path" || exit 1; nohup sh -c "exec $cmd" > "$dir/$slot.log" 2>&1 < /dev/null & echo $! > "$dir/$slot.pid")
   for i in $(seq 1 60); do
     http_up "$port" && { say "$slot: up at http://localhost:$port/ ($path)"; return; }
     pid="$(cat "$dir/$slot.pid")"
