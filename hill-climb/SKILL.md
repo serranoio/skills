@@ -48,6 +48,7 @@ Before stopping, stop every server and process the climb started and remove its 
 - A change made only to satisfy the metric (a marker added, a role swapped, information hidden) is named in the report, and reverted if it changes nothing a person would notice.
 - A failing check that also fails without the round's changes is named and not chased. Prove it: run that check on the base before merging.
 - A state nobody saw scores as absent. A fix nobody reproduced is reported as unproven, however sound its reasoning.
+- A state or failure case another test already proves is not staged again in the scored unit to win points, and its absence costs no points. Before a worker adds one, search for that test; if it exists, name it in the frame and leave the case out.
 - A worker that finds a product fault behind a finding reports it; it does not reword the measurement around it. The fault becomes the next round's work.
 - Reuse a worker across rounds (it keeps the brief and the code in mind); never reuse a grader.
 
