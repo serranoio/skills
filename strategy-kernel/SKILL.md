@@ -62,7 +62,7 @@ Ask the user only for decisions, preferences, priorities, tradeoffs, constraints
 - Keep visible Diagnosis problem-oriented; treat the user's goal as internal framing and put useful target outcomes or acceptance criteria with Coherent Actions.
 - Use Diagnosis subsections where they add clarity; avoid repeating the same fact under multiple headings.
 - Omit Guiding Policy when no useful direction or decision rule follows from the Diagnosis or request.
-- Prefer the simplest viable solution.
+- Prefer the simplest correct solution.
 
 ## Open Decisions
 
@@ -73,6 +73,25 @@ this order:
 1. If the codebase can answer it, inspect the codebase and answer from evidence.
 2. If only the user can answer it, ask the user and include a recommended answer.
 3. Use the resolved answer to update the diagnosis, guiding policy, coherent actions, or architecture.
+
+Resolve decisions in a separate subagent pass, so the answers are not biased by
+the reasoning that produced the plan. Give the subagent each decision, its
+options and the evidence (files, measurements, constraints), never your
+recommendation or your reasoning for it. Instruct it to choose the correct
+solution: the one that removes the cause and holds in every case the evidence
+names. A hack (a workaround, special case, timeout, duplicate or bypass that
+hides the cause) is never the answer; when a cheaper hack exists, the subagent
+names it in one line with the case it fails. Adopt its answers; where you
+disagree, show both to the user. Without a subagent tool, resolve inline and
+say so.
+
+Example:
+
+- Decision: when does a shard cash reservation end?
+- Hack, rejected: a 10-minute lease. Fails when a crashed session resumes after
+  11 minutes and its cash has gone to another session.
+- Correct: it ends when its Deployment stops or breaches, or when its namespace
+  is removed.
 
 When the user asks to go through decisions one by one, present one decision,
 wait for the answer, then present the next.
