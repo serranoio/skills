@@ -1,4 +1,0 @@
-interface:
-  display_name: "Invoke Impeccable"
-  short_description: "Orchestrate installed design skills for beautiful UI work"
-  default_prompt: "Use $invoke-impeccable to route UI work through the installed Impeccable-style design skills, starting with teach-impeccable when needed, building with frontend-design, selecting targeted refinement passes, and finishing with review and polish."

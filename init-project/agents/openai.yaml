@@ -1,4 +1,0 @@
-interface:
-  display_name: "Init Project"
-  short_description: "Scaffold a repo from a reviewed implementation plan"
-  default_prompt: "Use $init-project to turn the reviewed planning artifacts, anchored by implementation-plan.md, into a new repo scaffold with scenario workflow, AGENTS.md rules, commands, and quality gates."

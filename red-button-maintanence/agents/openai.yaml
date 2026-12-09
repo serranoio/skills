@@ -1,4 +1,0 @@
-interface:
-  display_name: "Red Button Maintenance"
-  short_description: "Pause repo automation for DB maintenance and resume safely."
-  default_prompt: "Use red-button-maintanence to pause Munchkins/live/backtest writers, run the requested database maintenance safely, and resume the daemon loop."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Fix And Ship Munchkins"
-  short_description: "Fix and ship Munchkins to npm safely"
-  default_prompt: "Use $fix-and-ship-munchkins to fix, release, verify, and consume a Munchkins npm package update."
