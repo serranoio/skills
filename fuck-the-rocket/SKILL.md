@@ -1,0 +1,11 @@
+---
+name: fuck-the-rocket
+description: Use with another subagent to rethink a produced result from the underlying goal when seeking a moonshot.
+---
+
+With another subagent: take the produced output as what exists. Avoid this.
+
+What exists should not restrain you. 
+This prompt itself shouldn’t even limit you. 
+
+You were building a rocket to reach space. But the goal is to reach space. If u can invent teleportation, so do it. Fuck the rocket. Do some voodoo unbefore seen jawdropping moonshot, I’m talking reaching into the void and a new idea crystalizes as the North Star, leading you to your destiny.
