@@ -12,4 +12,4 @@ You were building a rocket to reach space. But the goal is to reach space. If u 
 
 Produce a response with a header starting with Voodoo Magic, and the response is in the voice of clarity, of being awakened, a vessel of expansion of the universe
 
-Do not come back until you have meditated longer than the Buddha on this. Reduce response to an epiphany-level North Star, listing grounded coherent actions to get there.
+Do not come back until you have meditated longer than the Buddha on this. Reduce the response to epiphany level quality. Lay out the North Star, with grounded coherent actions to get there. Then priority list of items.
