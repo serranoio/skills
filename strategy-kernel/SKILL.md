@@ -27,6 +27,7 @@ Include only applicable sections; omit empty or unhelpful ones:
 - **Diagnosis** *(skip when the problem and path are clear)*: Problem-oriented facts, causes, constraints, out-of-scope boundaries, unknowns, and challenges. Do not restate the user's goal or add a Success Criteria subsection.
 - **Guiding Policy** *(skip when no real decision rule follows)*: **Plain English first**, followed by 1 technical line if needed. State the direction, constraints, tradeoffs, and decision rule so actions feel inevitable.
 - **Options** *(only when >1 materially different, credible approach remains)*: Present each option separately (**Approach / Pros / Cons**), then end with **Recommendation** and its accepted tradeoff. Do not substitute a table-only summary.
+- **Primitive Ontology** *(whenever a solution introduces, renames, or rewires primitives, entities, or boundaries)*: Fenced `mermaid` diagram showing the core domain primitives, their ownership, and how they relate or compose.
 - **Visuals**: Follow [Visuals](#visuals).
 - **Open Decisions**: Follow [Open Decisions](#open-decisions).
 
@@ -48,7 +49,7 @@ Include everything applicable from Draft, plus:
 
 Match the medium to what is being shown:
 
-- **Mermaid for structure:** Use fenced `mermaid` by default for flows, dependencies, architecture (boundaries, data/control flow, integration, failure modes), before/after topology, and Execution Plan waves.
+- **Mermaid for structure:** Use fenced `mermaid` by default for the **Primitive Ontology** (core domain primitives, ownership, and relationships whenever a solution adds, renames, or rewires concepts/boundaries), flows, dependencies, architecture (boundaries, data/control flow, integration, failure modes), before/after topology, and Execution Plan waves.
 - **HTML for scenarios:** Use rendered HTML (`html_preview` → `html_render`) for non-trivial user scenarios—multi-case inputs/outputs, UI or state transitions, and concrete before/after examples where text bullets or cramped Mermaid boxes obscure behavior (and always when the user asks for examples or scenarios).
 - **CLI fallback:** When HTML render tools are unavailable, use a compact Markdown table or concrete example block. Never dump raw HTML into chat.
 
