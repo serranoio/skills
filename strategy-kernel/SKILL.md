@@ -27,7 +27,9 @@ Include only applicable sections; omit empty or unhelpful ones:
 - **Diagnosis** *(skip when the problem and path are clear)*: Problem-oriented facts, causes, constraints, out-of-scope boundaries, unknowns, and challenges. Do not restate the user's goal or add a Success Criteria subsection.
 - **Guiding Policy** *(skip when no real decision rule follows)*: **Plain English first**, followed by 1 technical line if needed. State the direction, constraints, tradeoffs, and decision rule so actions feel inevitable.
 - **Options** *(only when >1 materially different, credible approach remains)*: Present each option separately (**Approach / Pros / Cons**), then end with **Recommendation** and its accepted tradeoff. Do not substitute a table-only summary.
-- **Primitive Ontology** *(whenever a solution introduces, renames, or rewires primitives, entities, or boundaries)*: Fenced `mermaid` diagram showing the core domain primitives, their ownership, and how they relate or compose.
+- **Primitive Ontology** *(whenever a solution introduces, renames, or rewires primitives, entities, or boundaries)*: Primitives first, then the diagram.
+  1. **Primitives**: list every primitive the solution introduces or changes, and only those. For each, give its name, what it is in one plain sentence, its status (new, extended, renamed or removed) and its home in the project's vocabulary (glossary or domain page › section). This list is the subset of the vocabulary the change touches, not a second glossary. Search the vocabulary before naming anything. Define a new primitive once, in the existing page that owns its neighbours, and list that edit under Documentation Changes.
+  2. **Diagram**: one high-level fenced `mermaid` diagram showing how those primitives compose into the outcome the user cares about. Mark each listed primitive with its status. Any other box must be an existing vocabulary term, unmarked. Show no stores, tables, fields or files. Add a detailed diagram only when the user asks.
 - **Visuals**: Follow [Visuals](#visuals).
 - **Open Decisions**: Follow [Open Decisions](#open-decisions).
 
