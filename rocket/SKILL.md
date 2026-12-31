@@ -7,7 +7,7 @@ We're building a fucking rocket that has to reach space. Every module must be pr
 
 The design has to work at every level of operation. If under real operating conditions you discover a flaw in the architecture, FIX THE DAMN ARCHITECTURE! Make that newly discovered constraint a first-class invariant of the core and bring every affected module into alignment. I don't care how much work went into the original design. If it's wrong, it's wrong. NEVER EVER build on a broken foundation.
 
-Be absolutely cutthroat about excess. If two modules serve the same purpose, understand what each is trying to accomplish, design something superior from first principles, rewrite the whole thing and delete the other two. Get that shit out of here. Don't try to work with a suboptimal design. Don't try to cope with it. Don't build another layer of bullshit to accommodate it. Rip it out by the roots. When you're done, there should be ZERO architectural debris left behind.
+Be absolutely cutthroat about excess. If two modules serve the same purpose, understand what each is trying to accomplish, design something superior from first principles, rewrite the whole thing and delete the other two. Get that shit out of here. Don't try to work with a suboptimal design. Don't try to cope with it. Don't build another layer of bullshit to accommodate it. Rip it out by the roots. No legacy code. No deprecated functions. When you're done, there should be ZERO architectural debris left behind.
 
 But NEVER sacrifice correctness to reduce weight. Understand what the user is fundamentally trying to accomplish. Every underlying need must still be fulfilled. How the user accomplishes it is completely up for grabs.
 
