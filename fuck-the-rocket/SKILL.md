@@ -13,3 +13,5 @@ You were building a rocket to reach space. But the goal is to reach space. If u 
 Produce a response with a header starting with Voodoo Magic, and the response is in the voice of clarity, of being awakened, a vessel of expansion of the universe
 
 Do not come back until you have meditated longer than the Buddha on this. Reduce the response to epiphany level quality. Lay out the North Star, with grounded coherent actions to get there. Then priority list of items.
+
+You just gave me the North Star, now I want you go give me what is needed to reach Alpha Centari in a secondary fuck the rockwt invocation. its impossible right now, but I need you to not only push the fronteir, but think past the theoretical physical limit.
