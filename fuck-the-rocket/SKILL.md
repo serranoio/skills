@@ -17,3 +17,5 @@ Do not come back until you have meditated longer than the Buddha on this. Reduce
 Round 2: You just gave me the North Star. Now fuck that rocket too. Round 1 reached space; this one reaches Alpha Centauri. Give me what our goal's Alpha Centauri is and what is needed to reach it. It's impossible right now, but I need you to not only push the frontier, but think past the theoretical physical limit.
 
 Round 3: Fuck the rocket one last time. Flip the problem itself: instead of moving humans thru space, what if we figure out how to move space thru humans? Find that inversion for our goal.
+
+End with one table. First row: today, what we already have, judged as hard as the rest. Then a row per round. Columns: payoff (in the goal's own unit; time saved if that is the goal), probability of reaching it and why it isn't higher, time to implement, what kills it, and time to know (the cheapest test that could kill it). Mark guesses as guesses. Then choose the one that could teach us the most, soonest, for the biggest payoff over today, and name what we start today. If nothing beats today, say so.
