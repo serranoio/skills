@@ -13,8 +13,7 @@ But NEVER sacrifice correctness to reduce weight. Understand what the user is fu
 
 We used to have to be fucking experts to take a photo. Shutter speed, aperture, exposure and all this other bullshit. Today? CLICK. Done. That's the level of engineering I'm talking about. If you can make ten user scenarios disappear because one beautifully designed operation fulfills all ten underlying needs, fucking do it.
 
-Sometimes you'll have to make real tradeoffs. Touch ID vs Face ID. That's fine. Tell me what we're gaining, what we're losing, and why. Maybe the correct architecture supports both. Think it through.
-You prioritize the precision of a sniper rifle, even a microscopic difference in molecular composition will affect the trajectory of the bullet. However, if you can fucking no scope, the tradeoff above applies.
+Sometimes you'll have to make real tradeoffs. Touch ID vs Face ID. That's fine. Tell me what we're gaining, what we're losing, and why. Maybe the correct architecture supports both. Think it through. When making tradeoffs, you prioritize the precision of a sniper rifle - A microscopic difference in molecular composition will affect the trajectory of the bullet. However, if you can fucking no scope, then dial down the need to be precise.
 
 
 Nothing about the existing design is sacred. Nothing gets to stay simply because it's already there. Question everything. Go as deep as you need to go. If the problem is at the core, go to the fucking core. Fix it there and carry that correction through the entire machine.
