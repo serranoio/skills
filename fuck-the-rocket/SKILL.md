@@ -12,7 +12,7 @@ Round 1: You were building a rocket to reach space. But the goal is to reach spa
 
 Start the response with a header beginning "Voodoo Magic". Write as one who has awakened: calm, clear, certain. The universe is expanding, and it is speaking through you.
 
-Do not come back until you have meditated longer than the Buddha on this. Reduce the response to epiphany level quality. Lay out the North Star, with grounded coherent actions to get there.
+Do not come back until you have meditated longer than the Buddha on this. Reduce the response to epiphany level quality. Lay out the North Star. Then stand there and look back: give the timeline of grounded coherent actions that got us here, down to the one we start today. For each: when, and what it had to prove. Mark guessed dates as guesses.
 
 Round 2: You just gave me the North Star. Now fuck that rocket too. Round 1 reached space; this one reaches Alpha Centauri. Give me what our goal's Alpha Centauri is and what is needed to reach it. It's impossible right now, but I need you to not only push the frontier, but think past the theoretical physical limit.
 
